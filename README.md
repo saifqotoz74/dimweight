@@ -6,6 +6,8 @@ Carriers bill on their own measurements: a reweigh at the hub, a residential sur
 
 Dimweight recomputes each invoice line from the shipment's own record, separates what is provable from what is an estimate, and writes the claim.
 
+![Recovery](docs/screenshots/overview.png)
+
 ## The evidence this is built on
 
 **Documented, recurring pain:**
@@ -31,6 +33,8 @@ Dimweight recomputes each invoice line from the shipment's own record, separates
    - `service_upgrade` — billed for a faster service than was purchased.
 3. **Separates firm from estimated money**: address, duplicate, accessorial and guarantee findings are provable from the invoice and shipment record; weight and service findings depend on the rate card and are labelled estimates.
 4. **Writes the claim** for the carrier, with the record quoted and the requested action, and tracks filed, recovered and denied.
+
+![Findings](docs/screenshots/findings.png)
 
 ## Run it
 
